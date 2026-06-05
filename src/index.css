@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=DM+Sans:wght@300;400;500;700&family=Satisfy&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-display: "Satisfy", cursive;
+
+  /* Custom colors from brand and theme specs */
+  --color-primary: #795556;
+  --color-primary-container: #f2c4c4;
+  --color-on-primary-container: #724f50;
+
+  --color-secondary: #914754;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #fea1af;
+  --color-on-secondary-container: #7a3541;
+
+  --color-tertiary: #984254;
+
+  --color-background: #fff8f6;
+  --color-on-background: #331203;
+
+  --color-surface-container: #ffeae1;
+  --color-surface-container-low: #fff1ec;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-high: #ffe2d7;
+  --color-surface-container-highest: #ffdbcc;
+
+  --color-on-surface: #331203;
+  --color-on-surface-variant: #504444;
+  --color-inverse-surface: #4c2613;
+  --color-inverse-on-surface: #ffede6;
+  --color-outline-variant: #d4c3c2;
+  --color-outline: #827473;
+  
+  --animate-float: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-15px) rotate(8deg);
+  }
+}
+
+.glass {
+  background: rgba(253, 246, 239, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Custom scrollbar matching the pink/sand theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #fff8f6;
+}
+::-webkit-scrollbar-thumb {
+  background: #d4c3c2;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #827473;
+}

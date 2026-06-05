@@ -1,0 +1,6 @@
+{
+  "name": "Cami Tejidos",
+  "description": "Tienda de crochet artesanal hecho a mano con amor. Encuentra amigurumis, llaveros, flores tejidas, bikinis y configura tus encargos personalizados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
